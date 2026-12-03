@@ -4,7 +4,7 @@ import React from "react";
 
 export const metadata: Metadata = {
   title: "NextBites | Discover Delicious Recipes",
-  description: "Discover delicious recipes for every mood.",
+  description: "Explore delicious recipes, discover new flavors, and find inspiration for your next meal with NextBites.",
 };
 
 export default function RootLayout({ children, }: Readonly<{
